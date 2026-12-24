@@ -1,1 +1,0 @@
-# ETF_M6_Integrated
